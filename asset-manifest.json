@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/setpassword/static/css/main.abefcd08.css",
+    "main.js": "/setpassword/static/js/main.eb902866.js",
+    "static/js/453.88d2c37e.chunk.js": "/setpassword/static/js/453.88d2c37e.chunk.js",
+    "static/media/login_back_img2.jpg": "/setpassword/static/media/login_back_img2.8a200e81fe9c1d0c6b69.jpg",
+    "static/media/Proxima Nova Bold.otf": "/setpassword/static/media/Proxima Nova Bold.fcaab2524c5baabd71f6.otf",
+    "static/media/Proxima Nova Extrabold.otf": "/setpassword/static/media/Proxima Nova Extrabold.53156c585a42e6a1382d.otf",
+    "static/media/ProximaNova-Regular.otf": "/setpassword/static/media/ProximaNova-Regular.ea03f826587148b7335d.otf",
+    "static/media/Proxima Nova Black.otf": "/setpassword/static/media/Proxima Nova Black.120f91ca1cfeced5a5ac.otf",
+    "static/media/Proxima Nova Semibold.otf": "/setpassword/static/media/Proxima Nova Semibold.815823c606e8fb5e1338.otf",
+    "static/media/Proxima Nova Thin.otf": "/setpassword/static/media/Proxima Nova Thin.e700c29b9bb60e33a161.otf",
+    "static/media/Proxima Nova Alt Light.otf": "/setpassword/static/media/Proxima Nova Alt Light.3a7c914cbc8035135c38.otf",
+    "static/media/black_logo.png": "/setpassword/static/media/black_logo.e8e568f37fb608c72ea9.png",
+    "index.html": "/setpassword/index.html",
+    "main.abefcd08.css.map": "/setpassword/static/css/main.abefcd08.css.map",
+    "main.eb902866.js.map": "/setpassword/static/js/main.eb902866.js.map",
+    "453.88d2c37e.chunk.js.map": "/setpassword/static/js/453.88d2c37e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.abefcd08.css",
+    "static/js/main.eb902866.js"
+  ]
+}
